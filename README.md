@@ -4,7 +4,17 @@ This is a repository for "A Survey on Remote Sensing Foundation Models: From Vis
 🌏 Please check out our survey paper: [A Survey on Remote Sensing Foundation Models: From Vision to Multimodality](https://arxiv.org/abs/2503.22081)
 ## Detail page
 You can see details of all papers and datasets here: [homepage](https://irip-buaa.github.io/)
+
+## Repository Status
+
+This repository maintains the resource list associated with the survey. It is intended to help readers quickly find papers, datasets, models, benchmarks, and agentic remote sensing systems discussed in the survey.
+
+Last curated update: 2026-06-24.
+
+Corrections and additions are welcome. Please see [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
 ## Table of Contents
+- [Recent Survey Update](#recent-survey-update)
 - [Dataset](#Dataset)
   - [Image](#Image)
   - [Image+Text](#Image+Text)
@@ -17,6 +27,73 @@ You can see details of all papers and datasets here: [homepage](https://irip-bua
   - [MLLM](#mllm)
   - [Agent](#agent)
   - [Other](#other)
+
+# Recent Survey Update
+
+The 2026 revision broadens the repository beyond early vision and vision-language foundation models. The additions below highlight recent resources on sensor-adaptive pretraining, multimodal reasoning, long-tail datasets, robustness benchmarks, open-vocabulary grounding, and agentic Earth observation.
+
+## Recent Models and Methods
+
+| Name | Focus | Paper / Project |
+|------------|------------|---------------|
+| RAMEN | Resolution-adjustable multimodal encoder for Earth observation | [CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Houdre_RAMEN_Resolution-Adjustable_Multimodal_Encoder_for_Earth_Observation_CVPR_2026_paper.html) |
+| THOR | Versatile Earth observation foundation model for climate and society applications | [CVPRW 2026](https://openaccess.thecvf.com/content/CVPR2026W/EarthVision/html/Forgaard_THOR_A_Versatile_Foundation_Model_for_Earth_Observation_Climate_and_CVPRW_2026_paper.html) |
+| TerraFlow | Multimodal and multitemporal Earth observation representation learning | [arXiv 2026](https://arxiv.org/abs/2603.12762) |
+| SpectralEarth-FM | Hyperspectral imagery in multimodal Earth observation pretraining | [arXiv 2026](https://arxiv.org/abs/2605.21075) |
+| FLORO | Multimodal geospatial foundation model across sensors and scales | [arXiv 2026](https://arxiv.org/abs/2605.28174) |
+| SMARTIES | Spectrum-aware multi-sensor auto-encoder | [ICCV 2025](https://openaccess.thecvf.com/content/ICCV2025/html/Sumbul_SMARTIES_Spectrum-Aware_Multi-Sensor_Auto-Encoder_for_Remote_Sensing_Images_ICCV_2025_paper.html) |
+| SIGMAE | Spectral-index-guided foundation model for multispectral remote sensing | [arXiv 2026](https://arxiv.org/abs/2603.07463) |
+| RingMoE | Mixture-of-modality-experts remote sensing foundation model | [arXiv 2025](https://arxiv.org/abs/2504.03166) |
+| SkySense V2 | Unified foundation model for multimodal remote sensing | [arXiv 2025](https://arxiv.org/abs/2507.13812) |
+| Falcon | Remote sensing vision-language foundation model | [arXiv 2025](https://arxiv.org/abs/2503.11070) |
+| GeoGround | Unified large vision-language model for remote sensing visual grounding | [arXiv 2024](https://arxiv.org/abs/2411.11904) |
+| SkyMoE | Vision-language foundation model with mixture of experts | [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/37653) |
+| Earth-OneVision | MLLM extended to more remote sensing modalities and tasks | [arXiv 2026](https://arxiv.org/abs/2606.10819) |
+| TerraScope | Pixel-grounded visual reasoning for Earth observation | [CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_TerraScope_Pixel-Grounded_Visual_Reasoning_for_Earth_Observation_CVPR_2026_paper.html) |
+| SkyNative | Native multimodal framework for visual evidence reasoning | [arXiv 2026](https://arxiv.org/abs/2605.17949) |
+| GeoVLM-R1 | Reinforcement fine-tuning for remote sensing reasoning | [arXiv 2025](https://arxiv.org/abs/2509.25026) |
+| RemoteReasoner | Unified geospatial reasoning workflow | [arXiv 2025](https://arxiv.org/abs/2507.19280) |
+| RemoteZero | Geospatial reasoning with zero human annotations | [arXiv 2026](https://arxiv.org/abs/2605.04451) |
+| GeoX | Geospatial reasoning through self-play and verifiable rewards | [arXiv 2026](https://arxiv.org/abs/2605.20006) |
+
+## Recent Datasets and Benchmarks
+
+| Name | Category | Paper / Project |
+|------------|------------|---------------|
+| PANGAEA | Global benchmark for geospatial foundation models | [arXiv 2024](https://arxiv.org/abs/2412.04204) |
+| SpectralEarth-MM | Multimodal, multisensor pretraining data | [arXiv 2026](https://arxiv.org/abs/2605.21075) |
+| BigEarthNet.txt | Large-scale multi-sensor image-text dataset and benchmark | [arXiv 2026](https://arxiv.org/abs/2603.29630) |
+| GeoSeg-1M | Open-world geospatial segmentation data | [arXiv 2026](https://arxiv.org/abs/2511.23332) |
+| UHR-CoZ | Ultra-high-resolution visual focusing / evidence-grounded understanding | [arXiv 2026](https://arxiv.org/abs/2602.14201) |
+| FusionRS | RGB-infrared remote sensing vision-language dataset | [arXiv 2026](https://arxiv.org/abs/2606.17020) |
+| Sky-VT-300k | Multimodal in-context segmentation data | [CVPR 2026](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SkySense-VITA_Towards_Universal_In-context_Segmentation_of_Multi-modal_Remote_Sensing_Imagery_CVPR_2026_paper.html) |
+| OpenEarthAgent Dataset | Agentic Earth observation instruction data | [arXiv 2026](https://arxiv.org/abs/2602.17665) |
+| ChronoEarth-492K | Long-horizon spatiotemporal hyperspectral dataset and benchmark | [arXiv 2026](https://arxiv.org/abs/2605.15666) |
+| SkyCap | Bitemporal VHR optical-SAR quartets | [arXiv 2025](https://arxiv.org/abs/2512.14755) |
+| Sentinel2Cap | Human-annotated Sentinel-2 image captioning benchmark | [arXiv 2026](https://arxiv.org/abs/2605.03189) |
+| VLRS-Bench | Vision-language reasoning benchmark for remote sensing | [arXiv 2026](https://arxiv.org/abs/2602.07045) |
+| OmniEarth | Geospatial VLM benchmark | [arXiv 2026](https://arxiv.org/abs/2603.09471) |
+| UHR-Micro | Ultra-high-resolution evidence localization benchmark | [arXiv 2026](https://arxiv.org/abs/2605.12237) |
+| EarthShift | Robustness benchmark for real-world distribution shifts | [arXiv 2026](https://arxiv.org/abs/2605.29330) |
+| GeoMMBench | Expert-level multimodal intelligence in geoscience and remote sensing | [arXiv 2026](https://arxiv.org/abs/2604.08896) |
+| LithoBench | Remote-sensing lithology interpretation benchmark | [arXiv 2026](https://arxiv.org/abs/2605.07640) |
+| GroundSet | Cadastral-grounded vector-data spatial understanding dataset | [arXiv 2026](https://arxiv.org/abs/2603.14609) |
+
+## Recent Agentic and Trustworthy EO Resources
+
+| Name | Focus | Paper / Project |
+|------------|------------|---------------|
+| RemoteAgent | RL-based agentic MLLMs for Earth observation | [arXiv 2026](https://arxiv.org/abs/2604.07765) |
+| EO-Gym | Interactive environment for Earth observation agents | [arXiv 2026](https://arxiv.org/abs/2605.01250) |
+| Earth-Agent | Geospatial agentic system | [OpenReview 2026](https://openreview.net/forum?id=dkIXAbWuxO) |
+| OpenEarthAgent | Open agent framework for Earth observation | [arXiv 2026](https://arxiv.org/abs/2602.17665) |
+| ThinkGeo | Remote sensing tool orchestration | [arXiv 2025](https://arxiv.org/abs/2505.23752) |
+| GeoDisaster | Agentic geospatial reasoning for disaster response | [arXiv 2026](https://arxiv.org/abs/2606.17246) |
+| IC-EO | Interpretable code-based assistant for Earth observation | [arXiv 2026](https://arxiv.org/abs/2602.00117) |
+| Bidirectional Semantic Complementary Tool Retrieval | Tool retrieval for remote sensing agents | [arXiv 2026](https://arxiv.org/abs/2606.07538) |
+| Risk-Aware LLM Agents for Geospatial Data Retrieval | Adversarial evaluation for unsafe tool use | [arXiv 2026](https://arxiv.org/abs/2606.15077) |
+| Atmospheric Retrieval Hijacking | Prompt-injection risk in remote sensing VLM-RAG | [arXiv 2026](https://arxiv.org/abs/2605.07273) |
+| No One Knows the State of the Art in Geospatial Foundation Models | Audit of comparability and reproducibility problems | [arXiv 2026](https://arxiv.org/abs/2605.12678) |
 
 # Dataset
 
@@ -274,14 +351,14 @@ You can see details of all papers and datasets here: [homepage](https://irip-bua
 | SoftCon          | [Multi-label Guided Soft Contrastive Learning for Efficient Earth Observation Pretraining](https://arxiv.org/abs/2409.00007)     | CVPR 2023                                               | -                                                             |
 | Sen12MS          | [SEN12MS--A curated dataset of georeferenced multi-spectral sentinel-1/2 imagery for deep learning and data fusion](https://ieeexplore.ieee.org/document/8765432) | IEEE TGRS 2019                                         | -                                                             |
 | BigEarthNet-S2   | [Bigearthnet: A large-scale benchmark archive for remote sensing image understanding](https://ieeexplore.ieee.org/document/8765433) | IEEE TGRS 2019                                         | -                                                             |
-| MSAR       | [Large-scale multi-class SAR image target detection dataset-1.0](https://example.com/msar) | IEEE TGRS 2021 | - |
-| SAR-Ship   | [SAR target recognition based on cross-domain and cross-task transfer learning](https://example.com/sar-ship) | IEEE Access 2020 | - |
-| SAMPLE     | [A SAR dataset for ATR development: the Synthetic and Measured Paired Labeled Experiment (SAMPLE)](https://example.com/sample) | IEEE TGRS 2019 | - |
-| DIOR-RSVG  | [Rsvg: Exploring data and models for visual grounding on remote sensing data](https://example.com/dior-rsvg) | IEEE Access 2021 | - |
-| Xview      | [xview: Objects in context in overhead imagery](https://example.com/xview) | Arxiv 2017 | - |
-| DIOR-R     | [Anchor-free oriented proposal generator for object detection](https://example.com/dior-r) | IEEE TGRS 2020 | - |
-| SpaceNetv1 | [Spacenet: A remote sensing dataset and challenge series](https://example.com/spacenetv1) | IGARSS 2017 | - |
-| -S2        | [Dynamicearthnet: Daily multi-spectral satellite dataset for semantic change segmentation](https://example.com/-s2) | Arxiv 2021 | - |
+| MSAR       | Large-scale multi-class SAR image target detection dataset-1.0 | Journal of Radars 2022 | - |
+| SAR-Ship   | SAR target recognition based on cross-domain and cross-task transfer learning | IEEE Access 2019 | - |
+| SAMPLE     | A SAR dataset for ATR development: the Synthetic and Measured Paired Labeled Experiment (SAMPLE) | SPIE 2019 | - |
+| DIOR-RSVG  | Rsvg: Exploring data and models for visual grounding on remote sensing data | IEEE TGRS 2023 | - |
+| Xview      | [xview: Objects in context in overhead imagery](https://arxiv.org/abs/1802.07856) | Arxiv 2018 | - |
+| DIOR-R     | Anchor-free oriented proposal generator for object detection | IEEE TGRS 2022 | - |
+| SpaceNetv1 | [Spacenet: A remote sensing dataset and challenge series](https://arxiv.org/abs/1807.01232) | Arxiv 2018 | - |
+| DynamicEarthNet-S2 | [Dynamicearthnet: Daily multi-spectral satellite dataset for semantic change segmentation](https://openaccess.thecvf.com/content/CVPR2022/html/Toker_DynamicEarthNet_Daily_Multi-Spectral_Satellite_Dataset_for_Semantic_Change_Segmentation_CVPR_2022_paper.html) | CVPR 2022 | - |
 
 ## VLM
 

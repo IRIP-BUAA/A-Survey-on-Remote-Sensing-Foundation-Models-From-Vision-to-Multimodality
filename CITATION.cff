@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this resource list or survey, please cite the survey paper."
+title: "A Survey on Remote Sensing Foundation Models: From Vision to Multimodality"
+authors:
+  - family-names: Huang
+    given-names: Ziyue
+  - family-names: Yan
+    given-names: Hongxi
+  - family-names: Zhan
+    given-names: Qiqi
+  - family-names: Yang
+    given-names: Shuai
+  - family-names: Zhang
+    given-names: Mingming
+  - family-names: Zhang
+    given-names: Chenkai
+  - family-names: Lei
+    given-names: YiMing
+  - family-names: Liu
+    given-names: Zeming
+  - family-names: Liu
+    given-names: Qingjie
+  - family-names: Wang
+    given-names: Yunhong
+url: "https://arxiv.org/abs/2503.22081"
+repository-code: "https://github.com/IRIP-BUAA/A-Review-for-remote-sensing-vision-language-models"
