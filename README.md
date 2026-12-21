@@ -45,6 +45,7 @@ The 2026 revision broadens the repository beyond early vision and vision-languag
 | SIGMAE | Spectral-index-guided foundation model for multispectral remote sensing | [arXiv 2026](https://arxiv.org/abs/2603.07463) |
 | RingMoE | Mixture-of-modality-experts remote sensing foundation model | [arXiv 2025](https://arxiv.org/abs/2504.03166) |
 | SkySense V2 | Unified foundation model for multimodal remote sensing | [arXiv 2025](https://arxiv.org/abs/2507.13812) |
+| RSFM complementarity and fusion | Spatially gated feature fusion across frozen remote sensing foundation models | [GIScience & Remote Sensing 2026](https://doi.org/10.1080/15481603.2026.2775164) · [Code](https://github.com/DavidePiccinini98/Complementarity_of_Remote_Sensing_Foundation_Models) |
 | Falcon | Remote sensing vision-language foundation model | [arXiv 2025](https://arxiv.org/abs/2503.11070) |
 | GeoGround | Unified large vision-language model for remote sensing visual grounding | [arXiv 2024](https://arxiv.org/abs/2411.11904) |
 | SkyMoE | Vision-language foundation model with mixture of experts | [AAAI 2026](https://ojs.aaai.org/index.php/AAAI/article/view/37653) |
